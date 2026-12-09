@@ -1,4 +1,4 @@
-package com.example.SpringCalculatorForTest.service;
+package com.example.SpringCalculatorForTest;
 
 import org.springframework.stereotype.Service;
 
@@ -21,6 +21,9 @@ public class CalculatorServiceImpl implements CalculatorService {
 
     @Override
     public Float divide (Integer firstNum, Integer lastNum) {
+        if (lastNum == 0) {
+            throw new IllegalArgumentException();
+        }
         return (float)firstNum / lastNum;
     }
 }

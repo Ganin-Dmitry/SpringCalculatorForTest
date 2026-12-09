@@ -1,7 +1,7 @@
 package com.example.SpringCalculatorForTest.controller;
 
 
-import com.example.SpringCalculatorForTest.service.CalculatorService;
+import com.example.SpringCalculatorForTest.CalculatorService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
@@ -12,6 +12,11 @@ public class CalculatorController {
     private final CalculatorService service;
     public CalculatorController (CalculatorService service) {
         this.service = service;
+    }
+
+    @GetMapping
+    public String startView () {
+        return "Добро пожаловать в калькулятор!";
     }
 
     @GetMapping("/plus")

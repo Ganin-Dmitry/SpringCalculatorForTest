@@ -1,4 +1,4 @@
-package com.example.SpringCalculatorForTest.service;
+package com.example.SpringCalculatorForTest;
 
 public interface CalculatorService {
     Integer plus(Integer firstNum, Integer lastNum);
