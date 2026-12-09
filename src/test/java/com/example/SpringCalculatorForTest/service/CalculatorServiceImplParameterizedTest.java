@@ -1,7 +1,6 @@
 package com.example.SpringCalculatorForTest.service;
 
 import com.example.SpringCalculatorForTest.CalculatorServiceImpl;
-import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
@@ -9,6 +8,7 @@ import org.junit.jupiter.params.provider.MethodSource;
 import java.util.stream.Stream;
 
 import static com.example.SpringCalculatorForTest.constants.CalculatorServiceImplTestConstants.*;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class CalculatorServiceImplParameterizedTest {
 
@@ -49,7 +49,7 @@ public class CalculatorServiceImplParameterizedTest {
             Integer lastNum,
             Integer expectedResult){
         Integer result = out.plus(firstNum, lastNum);
-        Assertions.assertEquals(expectedResult, result);
+        assertEquals(expectedResult, result);
     }
 
     @ParameterizedTest
@@ -59,7 +59,7 @@ public class CalculatorServiceImplParameterizedTest {
             Integer lastNum,
             Integer expectedResult){
         Integer result = out.minus(firstNum, lastNum);
-        Assertions.assertEquals(expectedResult, result);
+        assertEquals(expectedResult, result);
     }
 
     @ParameterizedTest
@@ -69,7 +69,7 @@ public class CalculatorServiceImplParameterizedTest {
             Integer lastNum,
             Integer expectedResult){
         Integer result = out.multiply(firstNum, lastNum);
-        Assertions.assertEquals(expectedResult, result);
+        assertEquals(expectedResult, result);
     }
 
     @ParameterizedTest
@@ -79,6 +79,6 @@ public class CalculatorServiceImplParameterizedTest {
             Integer lastNum,
             Float expectedResult){
         Float result = out.divide(firstNum, lastNum);
-        Assertions.assertEquals(expectedResult, result);
+        assertEquals(expectedResult, result);
     }
 }
